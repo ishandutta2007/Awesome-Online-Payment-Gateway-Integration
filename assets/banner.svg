@@ -1,0 +1,188 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="280" viewBox="0 0 1200 280">
+  <defs>
+    <!-- Gradient backgrounds -->
+    <linearGradient id="bgGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#0f172a;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#1e293b;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#0f172a;stop-opacity:1" />
+    </linearGradient>
+    
+    <linearGradient id="titleGradient" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#60a5fa;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#a78bfa;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#f472b6;stop-opacity:1" />
+    </linearGradient>
+    
+    <linearGradient id="subtitleGradient" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#94a3b8;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#64748b;stop-opacity:1" />
+    </linearGradient>
+    
+    <linearGradient id="pulseGradient" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#22d3ee;stop-opacity:0.6" />
+      <stop offset="50%" style="stop-color:#a78bfa;stop-opacity:0.6" />
+      <stop offset="100%" style="stop-color:#f472b6;stop-opacity:0.6" />
+    </linearGradient>
+    
+    <radialGradient id="glow1" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" style="stop-color:#60a5fa;stop-opacity:0.15" />
+      <stop offset="100%" style="stop-color:#60a5fa;stop-opacity:0" />
+    </radialGradient>
+    
+    <radialGradient id="glow2" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" style="stop-color:#a78bfa;stop-opacity:0.15" />
+      <stop offset="100%" style="stop-color:#a78bfa;stop-opacity:0" />
+    </radialGradient>
+    
+    <radialGradient id="glow3" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" style="stop-color:#f472b6;stop-opacity:0.15" />
+      <stop offset="100%" style="stop-color:#f472b6;stop-opacity:0" />
+    </radialGradient>
+    
+    <!-- Animated flow lines -->
+    <pattern id="gridPattern" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="url(#pulseGradient)" stroke-width="0.5" opacity="0.3">
+        <animateTransform attributeName="transform" type="translate" values="0,0;40,40;0,0" dur="8s" repeatCount="indefinite"/>
+      </path>
+    </pattern>
+    
+    <!-- Payment card icon path -->
+    <path id="cardIcon" d="M0 0h24v16H0zM4 4h16v8H4zM8 8h8v2H8z" fill="none" stroke="currentColor" stroke-width="1.5"/>
+  </defs>
+  
+  <!-- Background -->
+  <rect width="1200" height="280" fill="url(#bgGradient)"/>
+  
+  <!-- Subtle animated grid background -->
+  <rect width="1200" height="280" fill="url(#gridPattern)" opacity="0.4"/>
+  
+  <!-- Animated glow orbs -->
+  <circle cx="150" cy="80" r="120" fill="url(#glow1)">
+    <animate attributeName="r" values="100;140;100" dur="6s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0.15;0.25;0.15" dur="6s" repeatCount="indefinite"/>
+  </circle>
+  
+  <circle cx="1050" cy="200" r="150" fill="url(#glow2)">
+    <animate attributeName="r" values="130;170;130" dur="7s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0.1;0.2;0.1" dur="7s" repeatCount="indefinite"/>
+  </circle>
+  
+  <circle cx="600" cy="140" r="80" fill="url(#glow3)">
+    <animate attributeName="r" values="60;100;60" dur="5s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0.1;0.18;0.1" dur="5s" repeatCount="indefinite"/>
+  </circle>
+  
+  <!-- Floating animated particles/cards -->
+  <g opacity="0.6">
+    <!-- Card 1 -->
+    <g transform="translate(80, 180)">
+      <rect x="0" y="0" width="48" height="32" rx="4" fill="#1e293b" stroke="#334155" stroke-width="1">
+        <animateTransform attributeName="transform" type="translate" values="0,0;-5,-8;0,0" dur="4s" repeatCount="indefinite"/>
+      </rect>
+      <rect x="6" y="6" width="12" height="8" rx="2" fill="#60a5fa" opacity="0.8"/>
+      <rect x="6" y="18" width="36" height="4" rx="2" fill="#475569"/>
+      <rect x="6" y="24" width="24" height="4" rx="2" fill="#475569"/>
+    </g>
+    
+    <!-- Card 2 -->
+    <g transform="translate(200, 20)">
+      <rect x="0" y="0" width="40" height="26" rx="3" fill="#1e293b" stroke="#334155" stroke-width="1">
+        <animateTransform attributeName="transform" type="translate" values="0,0;8,-5;0,0" dur="5s" repeatCount="indefinite"/>
+      </rect>
+      <rect x="4" y="4" width="10" height="6" rx="1" fill="#a78bfa" opacity="0.8"/>
+      <rect x="4" y="14" width="30" height="3" rx="1" fill="#475569"/>
+      <rect x="4" y="19" width="20" height="3" rx="1" fill="#475569"/>
+    </g>
+    
+    <!-- Card 3 -->
+    <g transform="translate(1080, 60)">
+      <rect x="0" y="0" width="44" height="28" rx="4" fill="#1e293b" stroke="#334155" stroke-width="1">
+        <animateTransform attributeName="transform" type="translate" values="0,0;-3,6;0,0" dur="4.5s" repeatCount="indefinite"/>
+      </rect>
+      <rect x="5" y="5" width="11" height="7" rx="2" fill="#f472b6" opacity="0.8"/>
+      <rect x="5" y="16" width="32" height="3" rx="1" fill="#475569"/>
+      <rect x="5" y="21" width="22" height="3" rx="1" fill="#475569"/>
+    </g>
+    
+    <!-- Card 4 -->
+    <g transform="translate(980, 200)">
+      <rect x="0" y="0" width="42" height="28" rx="3" fill="#1e293b" stroke="#334155" stroke-width="1">
+        <animateTransform attributeName="transform" type="translate" values="0,0;4,-4;0,0" dur="5.5s" repeatCount="indefinite"/>
+      </rect>
+      <rect x="5" y="5" width="10" height="6" rx="1" fill="#22d3ee" opacity="0.8"/>
+      <rect x="5" y="15" width="30" height="3" rx="1" fill="#475569"/>
+      <rect x="5" y="20" width="18" height="3" rx="1" fill="#475569"/>
+    </g>
+  </g>
+  
+  <!-- Animated flow lines connecting elements -->
+  <g stroke="url(#pulseGradient)" stroke-width="1.5" fill="none" opacity="0.4">
+    <path d="M150 80 Q350 50 550 80 Q750 110 950 140 Q1100 160 1050 200">
+      <animate attributeName="stroke-dashoffset" values="0;-100;0" dur="4s" repeatCount="indefinite"/>
+      <animate attributeName="stroke-dasharray" values="20,10;10,20;20,10" dur="3s" repeatCount="indefinite"/>
+    </path>
+    <path d="M1050 200 Q850 220 650 190 Q450 160 250 180 Q100 190 150 80">
+      <animate attributeName="stroke-dashoffset" values="0;100;0" dur="5s" repeatCount="indefinite"/>
+      <animate attributeName="stroke-dasharray" values="15,15;25,5;15,15" dur="4s" repeatCount="indefinite"/>
+    </path>
+  </g>
+  
+  <!-- Pulse rings -->
+  <g fill="none" stroke="url(#pulseGradient)" stroke-width="1">
+    <circle cx="600" cy="140" r="50" opacity="0.3">
+      <animate attributeName="r" values="30;120;30" dur="3s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.4;0;0.4" dur="3s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="600" cy="140" r="50" opacity="0.2">
+      <animate attributeName="r" values="50;150;50" dur="4s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.3;0;0.3" dur="4s" repeatCount="indefinite"/>
+      <set attributeName="begin" value="1.5s"/>
+    </circle>
+  </g>
+  
+  <!-- Title -->
+  <text x="600" y="115" text-anchor="middle" font-family="'Segoe UI', 'Inter', -apple-system, BlinkMacSystemFont, sans-serif" font-size="48" font-weight="800" fill="url(#titleGradient)" letter-spacing="-0.5px" paint-order="stroke fill">
+    <textPath href="#titlePath" startOffset="50%" text-anchor="middle">Awesome Payment Gateway Integration</textPath>
+  </text>
+  
+  <!-- Subtitle -->
+  <text x="600" y="168" text-anchor="middle" font-family="'Segoe UI', 'Inter', -apple-system, BlinkMacSystemFont, sans-serif" font-size="18" font-weight="400" fill="url(#subtitleGradient)" letter-spacing="0.3px">
+    Curated SaaS &amp; Open-Source Tools for Accounting Sync, Payout Reconciliation &amp; Self-Hosted Payment-to-Ledger Engines
+  </text>
+  
+  <!-- Decorative separator line -->
+  <g transform="translate(600, 185)">
+    <line x1="-80" y1="0" x2="80" y2="0" stroke="url(#pulseGradient)" stroke-width="2" stroke-linecap="round" opacity="0.6">
+      <animate attributeName="x1" values="-80;-100;-80" dur="2s" repeatCount="indefinite"/>
+      <animate attributeName="x2" values="80;100;80" dur="2s" repeatCount="indefinite"/>
+    </line>
+    <circle cx="0" cy="0" r="4" fill="url(#pulseGradient)" opacity="0.8">
+      <animate attributeName="r" values="3;6;3" dur="1.5s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.8;1;0.8" dur="1.5s" repeatCount="indefinite"/>
+    </circle>
+  </g>
+  
+  <!-- Stats badges row -->
+  <g transform="translate(600, 210)" font-family="'Segoe UI', 'Inter', -apple-system, BlinkMacSystemFont, sans-serif" font-size="13" font-weight="500">
+    <g transform="translate(-200, 0)" opacity="0.85">
+      <rect x="-35" y="-10" width="70" height="22" rx="11" fill="#1e293b" stroke="#334155" stroke-width="1"/>
+      <text x="0" y="3" text-anchor="middle" fill="#60a5fa">💳 SaaS</text>
+      <animate attributeName="opacity" values="0.85;1;0.85" dur="2s" repeatCount="indefinite"/>
+    </g>
+    <g transform="translate(0, 0)" opacity="0.85">
+      <rect x="-40" y="-10" width="80" height="22" rx="11" fill="#1e293b" stroke="#334155" stroke-width="1"/>
+      <text x="0" y="3" text-anchor="middle" fill="#a78bfa">🔓 Open Source</text>
+      <animate attributeName="opacity" values="0.85;1;0.85" dur="2s" repeatCount="indefinite"/>
+      <set attributeName="begin" value="0.3s"/>
+    </g>
+    <g transform="translate(200, 0)" opacity="0.85">
+      <rect x="-45" y="-10" width="90" height="22" rx="11" fill="#1e293b" stroke="#334155" stroke-width="1"/>
+      <text x="0" y="3" text-anchor="middle" fill="#f472b6">🔄 Reconciliation</text>
+      <animate attributeName="opacity" values="0.85;1;0.85" dur="2s" repeatCount="indefinite"/>
+      <set attributeName="begin" value="0.6s"/>
+    </g>
+  </g>
+  
+  <!-- Invisible path for textPath -->
+  <path id="titlePath" d="M200 115 L1000 115" fill="none" stroke="none"/>
+</svg>
