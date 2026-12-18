@@ -17,7 +17,7 @@
 <p align="center">
   <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a>
   <a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
-  <a href="https://github.com/ishandutta2007/Awesome-Online-Payment-Gateway-Integration/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Online-Payment-Gateway-Integration?style=flat-square&logo=github&label=Stars&color=gold" alt="GitHub Stars" /></a>
+  <a href="https://github.com/ishandutta2007/Awesome-Online-Payment-Gateway-Integration/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Online-Payment-Gateway-Integration?style=flat-square&logo=github&label=Stars&color=gold" alt="GitHub_Stars" /></a>
   <a href="https://github.com/ishandutta2007/Awesome-Online-Payment-Gateway-Integration/network/members"><img src="https://img.shields.io/github/forks/ishandutta2007/Awesome-Online-Payment-Gateway-Integration?style=flat-square&logo=github&label=Forks&color=9cf" alt="GitHub Forks" /></a>
   <a href="https://github.com/ishandutta2007/Awesome-Online-Payment-Gateway-Integration/issues"><img src="https://img.shields.io/github/issues/ishandutta2007/Awesome-Online-Payment-Gateway-Integration?style=flat-square&logo=github&label=Issues&color=red" alt="GitHub Issues" /></a>
   <a href="https://github.com/ishandutta2007/Awesome-Online-Payment-Gateway-Integration/blob/main/LICENSE"><img src="https://img.shields.io/github/license/ishandutta2007/Awesome-Online-Payment-Gateway-Integration?style=flat-square&color=blue" alt="License" /></a>
@@ -53,9 +53,9 @@ The **payment gateway-to-accounting integration market** is estimated at **$8.5�
 
 ## 🔓 Open-Source GitHub Projects
 
-*Sorted by GitHub stars (descending)*
+*Sorted by GitHub_Stars (descending)*
 
-| Project | Stars | Description |
+| Project | GitHub_Stars | Description |
 |---------|-------|-------------|
 | **[medusajs/medusa](https://github.com/medusajs/medusa)** [<img src="https://img.shields.io/github/stars/medusajs/medusa?style=social&color=white" alt="Stars" />](https://github.com/medusajs/medusa/stargazers) | 37,748 ⭐ | The world's most flexible commerce platform for agents and developers. Headless commerce engine with extensive payment gateway integrations (Stripe, PayPal, Adyen, Klarna, etc.), multi-currency, multi-region, and a plugin architecture for custom payment flows. TypeScript/Node.js. |
 | **[saleor/saleor](https://github.com/saleor/saleor)** [<img src="https://img.shields.io/github/stars/saleor/saleor?style=social&color=white" alt="Stars" />](https://github.com/saleor/saleor/stargazers) | 23,672 ⭐ | High-performance, composable, headless commerce GraphQL API. Supports multiple payment gateways via plugins (Stripe, Braintree, Adyen, Mollie, etc.), checkout, order management, and multi-channel sales. Python/Django + GraphQL. |
@@ -67,7 +67,7 @@ The **payment gateway-to-accounting integration market** is estimated at **$8.5�
 
 ### Additional Strong Open-Source Options
 
-| Project | Stars | Description |
+| Project | GitHub_Stars | Description |
 |---------|-------|-------------|
 | **[cacao-accounting/cacao-accounting](https://github.com/cacao-accounting/cacao-accounting)** [<img src="https://img.shields.io/github/stars/cacao-accounting/cacao-accounting?style=social&color=white" alt="Stars" />](https://github.com/cacao-accounting/cacao-accounting/stargazers) | 10 ⭐ | Open-source accounting web/desktop app for SMEs (Apache 2.0, pre-release) with treasury, purchases, sales, inventory, and general accounting. Supports AR/AP, payments/collections, reconciliation, inventory valuation, tax rules, and bulk imports. Status: active development, not production-ready. |
 | **stripe-xero-csv** | ~50 ⭐ (est.) | PHP script that exports Stripe's balance-affecting transactions (charges, refunds, payouts) into a CSV recognizable by Xero's Import CSV Statement feature. Critical caveat: Xero API has no provision to insert bank statement lines (feature request pending since 2009) — you must run this script locally and import CSV files manually. Best for: teams wanting a free, scriptable way to prepare Stripe data for Xero import without a sync SaaS; not automated. |
@@ -91,7 +91,7 @@ The **payment gateway-to-accounting integration market** is estimated at **$8.5�
 
 1. **Fork** the repo.
 2. **Add/edit entries** in `README.md` (follow existing format).
-3. **Include**: name, link, 1–2 sentence description, pricing, free tier/trial details, company size (for SaaS), star count (for OSS), and whether it's SaaS or open-source.
+3. **Include**: name, link, 1–2 sentence description, pricing, free tier/trial details, company size (for SaaS), Stars_Count (for OSS), and whether it's SaaS or open-source.
 4. **Submit PR** with a short explanation.
 
 ⭐ **Star the repo if you find it useful!**
